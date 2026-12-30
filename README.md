@@ -22,7 +22,7 @@ Make an API key at [automatio.ai/integrations](https://automatio.ai/integrations
 AUTOMATIO_API_KEY=aut_...
 ```
 
-Tested in a browser with Filament 5 on Laravel 13 and PHP 8.4, and Filament 4 on Laravel 12 and PHP 8.2.
+Tested in a browser with Filament 5 on Laravel 13 and PHP 8.4, and Filament 4 on Laravel 12 and PHP 8.3.
 
 ## The page
 
