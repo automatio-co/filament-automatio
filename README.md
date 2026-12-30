@@ -7,7 +7,7 @@ Research on the web inside a Filament panel. The plugin adds:
 
 It is for back offices where people look things up on the web before they fill in a form. It needs an API key of an Automatio account; each use spends credits of that account. Light and dark mode, English and German.
 
-![The research page](docs/panel.png)
+![The research page](https://raw.githubusercontent.com/automatio-co/filament-automatio/main/docs/panel.png)
 
 ## Install
 
@@ -59,7 +59,7 @@ $table->recordActions([
 ]);
 ```
 
-![The action on a record](docs/action.png)
+![The action on a record](https://raw.githubusercontent.com/automatio-co/filament-automatio/main/docs/action.png)
 
 - The person sees the question and can change it before it is sent.
 - `saveInto('research')` saves the answer as Markdown, `saveInto('research', html: true)` as safe HTML.
