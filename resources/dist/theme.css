@@ -1,0 +1,31 @@
+/* The colours of the panel, in the light and in the dark mode of Filament. */
+.fi-body .automatio-desk__kind,
+.fi-body .automatio-desk__button {
+  border-radius: 8px;
+}
+.fi-body .automatio-desk__kind[aria-pressed="true"],
+.fi-body .automatio-desk__button--main,
+.fi-body .automatio-desk__button--main:hover {
+  border-color: var(--primary-600);
+  background: var(--primary-600);
+  color: #fff;
+}
+.fi-body .automatio-desk__answer h1,
+.fi-body .automatio-desk__answer h2,
+.fi-body .automatio-desk__answer h3 {
+  font-weight: 700;
+}
+.dark .fi-body .automatio-desk__kind:not([aria-pressed="true"]),
+.dark .fi-body .automatio-desk__button:not(.automatio-desk__button--main),
+.dark .fi-body .automatio-desk__text,
+.dark .fi-body .automatio-desk__answer:not(:empty) {
+  border-color: rgb(255 255 255 / 0.2);
+  background: transparent;
+  color: var(--gray-100);
+}
+.dark .fi-body .automatio-desk__answer a {
+  color: var(--primary-400);
+}
+.dark .fi-body .automatio-desk__note {
+  color: var(--gray-400);
+}
